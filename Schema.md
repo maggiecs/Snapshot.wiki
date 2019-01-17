@@ -67,4 +67,4 @@
 | `updated_at`      | datetime  | not null                       |
 
 + `author_id` references `author`  
-+ index on `:author_id
++ index on `:author_id`
