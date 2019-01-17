@@ -12,6 +12,7 @@
 | `updated_at`      | datetime  | not null                  |
 
 + index on `username, unique: true`
++ index on `email, unique: true`
 + index on `session_token, unique: true`
   
 ## `comments`
@@ -20,11 +21,14 @@
 | `id`                 | integer   | not null, primary key          |
 | `body`               | string    | not null                       |
 | `author_id`          | integer   | not null, indexed, foreign key |
+| `image_id`           | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
 + `author_id` references `users`
++ `image_id` references `images`
 + index on `author_id`
++ index on `image_id`
   
 ## `likes`
 | column name       | data type | details                        |
@@ -37,8 +41,8 @@
 
 + `user_id` references `users`  
 + `image_id` references `images`
-+ index on `[:image_id, :user_id], unique: true`
 + index on `:user_id, unique: true`
++ index on `:image_id, unique: true`
 
 ## `follows`
 | column name       | data type | details                        |
@@ -51,8 +55,8 @@
 
 + `user_id` references `users`  
 + `followed_user_id` references `followed_users`
++ index on `[:user_id, :followed_user_id] unique: true`
 + index on `:user_id, unique: true`
-+ index on `:followed_user_id, unique: true`
 
 ## `images`
 | column name       | data type | details                        |
@@ -63,4 +67,4 @@
 | `updated_at`      | datetime  | not null                       |
 
 + `author_id` references `author`  
-+ index on `:author_id, unique: true`
++ index on `:author_id
