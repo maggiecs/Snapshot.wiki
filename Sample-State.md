@@ -1,3 +1,5 @@
+#Sample State
+```js
 {
   entities: {
     posts: {
@@ -80,3 +82,4 @@
     imageForm: ["No file selected"],
   },
   session: { currentUserId: 100 }
+```
