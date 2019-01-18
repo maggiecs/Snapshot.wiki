@@ -35,7 +35,7 @@
         followerIds: [101],
         followingIds: [101],
         postIds: [1],
-        commentIds: [20],
+        commentIds: [30, 40],
       },
       101: {
         id: 101,
@@ -43,25 +43,25 @@
         followerIds: [100],
         followingIds: [100],
         postIds: [2, 3],
-        commentIds: [30, 40],
+        commentIds: [20],
       }
     },
     comments: {
         20: {
           id: 20,
-          authorId: 100,
+          authorId: 101,
           postId: [1],
           body: "What a cute puppy!"
         },
         30: {
           id: 30,
-          authorId: 101,
+          authorId: 100,
           postId: [2],
           body: "So cute!"
         },
         40: {
           id: 40,
-          authorId: 101,
+          authorId: 100,
           postId: [3],
           body: "Cutee!"
         },
