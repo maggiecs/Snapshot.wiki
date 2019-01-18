@@ -35,14 +35,15 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |
-| `image_id`        | integer   | not null, indexed, foreign key |             
+| `likeable_id`     | integer   | not null, indexed, foreign key | 
+| `likeable_type`   | integer   | not null, indexed              |           
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + `user_id` references `users`  
-+ `image_id` references `images`
++ `likeable_id` and `likeable_type` references polymorphic association
 + index on `:user_id, unique: true`
-+ index on `:image_id, unique: true`
++ index on `[likeable_id, likeable_type, user_id], unique: true`
 
 ## `follows`
 | column name       | data type | details                        |
