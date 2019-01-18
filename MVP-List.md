@@ -20,6 +20,6 @@ Snapshot, an Instagram clone, is a social media application that allows users to
 + The comment count is displayed for each image
 6. Following and Photofeed (01/30/2019, 1 day)
 + Logged in users can follow other users
-+ Users have a private dashboard of their followed user's images
++ Users have a private dashboard of their followed users' images
 + Users have a public profile of their own images
 7. Production README (01/31/2019, 0.5 days)
