@@ -12,7 +12,7 @@
         dateCreated: "January 1, 2019"
       },
       2: {
-        id: 3,
+        id: 2,
         img_url: "https://images.freeimages.com/images/small-previews/464/puppy-1400784.jpg",
         authorId: 101,
         likerIds: [100],
@@ -20,7 +20,7 @@
         dateCreated: "January 2, 2019"
       },
       3: {
-        id: 6,
+        id: 3,
         img_url: "https://images.freeimages.com/images/small-previews/411/puppies-1479262.jpg",
         authorId: 101,
         likerIds: [100, 101]
@@ -56,13 +56,13 @@
         30: {
           id: 30,
           authorId: 101,
-          postId: [3],
+          postId: [2],
           body: "So cute!"
         },
         40: {
           id: 40,
           authorId: 101,
-          postId: [6],
+          postId: [3],
           body: "Cutee!"
         },
       }
