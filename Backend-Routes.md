@@ -22,10 +22,9 @@
 + `DELETE /api/posts/:id` - remove a post
 
 ### `comments`
-+ `GET /api/comments/:id` - returns comments on a post
-+ `POST /api/comments` - creates a comment on a post
-+ `PATCH /api/comments/:id` - edit a comment on a post
-+ `DELETE /api/comments/:id` - remove a comment on a post
++ `GET /api/:postid/comments/:id` - returns comments on a post
++ `POST /api/:postid/comments` - creates a comment on a post
++ `DELETE /api/comments/:comment_id` - remove a comment on a post
 
 ### `likes`
 + `POST /api/posts/:post_id/likes` - like a post
