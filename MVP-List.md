@@ -11,8 +11,7 @@ Snapshot, an Instagram clone, is a social media application that allows users to
 3. Images (01/24/2019, 2 days)
 + Logged in users can upload images
 + Users can view a list images
-+ Users can add a description to their post
-+ Logged in users can edit existing images
++ Users can add a description to their post and edit the description.
 4. Likes (01/26/2019, 2 days)
 + Logged in users can 'like' images
 + The like count is displayed for each image
