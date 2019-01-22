@@ -8,7 +8,7 @@ Our components are organized as follows:
 
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 
-+ `/` when no logged in
++ `/` when not logged in
   + `Splash`
 + `/` when logged in
 + `PostIndex`
