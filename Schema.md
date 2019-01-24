@@ -59,11 +59,12 @@
 + index on `[:user_id, :followed_user_id] unique: true`
 + index on `:user_id, unique: true`
 
-## `images`
+## `posts`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `author_id`       | integer   | not null, indexed, foreign key |            
+| `author_id`       | integer   | not null, indexed, foreign key | 
+| `body`            | text      |                                |           
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
