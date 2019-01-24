@@ -5,6 +5,7 @@
     posts: {
       1: {
         id: 1,
+        body: "Isn't she cute?",
         img_url: "https://images.freeimages.com/images/large-previews/4da/puppy-1371458.jpg",
         authorId: 100,
         likerIds: [101],
@@ -13,6 +14,7 @@
       },
       2: {
         id: 2,
+        body: "",
         img_url: "https://images.freeimages.com/images/small-previews/464/puppy-1400784.jpg",
         authorId: 101,
         likerIds: [100],
@@ -21,6 +23,7 @@
       },
       3: {
         id: 3,
+        body: "<333",
         img_url: "https://images.freeimages.com/images/small-previews/411/puppies-1479262.jpg",
         authorId: 101,
         likerIds: [100, 101]
