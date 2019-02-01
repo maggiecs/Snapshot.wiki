@@ -20,7 +20,7 @@ Snapshot, an Instagram clone, is a social media application that allows users to
 + Logged in users can comment on posts
 + Logged in users can delete their on posts
 + The comment count is displayed for each post
-6. Likes and Following (01/30/2019, 2 days
+6. Likes and Following (01/30/2019, 2 days)
 + Logged in users can 'like' posts
 + The like count is displayed for each post
 + Logged in users can follow other users
